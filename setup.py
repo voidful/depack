@@ -9,7 +9,7 @@ setup(
     author_email='voidful.stack@gmail.com',
     long_description=open("README.md", encoding="utf8").read(),
     long_description_content_type="text/markdown",
-    setup_requires=['setuptools-git'],
+    python_requires='>=3.8',
     classifiers=[
         'Development Status :: 4 - Beta',
         "Intended Audience :: End Users/Desktop",
@@ -21,8 +21,7 @@ setup(
     keywords='zip unzip tar targz gz 7zip',
     packages=find_packages(),
     install_requires=[
-        "patool",
-        "nlp2"
+        "patool>=2.0"
     ],
     entry_points={
         'console_scripts': ['depack=de.pack:main', 'unpack=de.pack:main']
