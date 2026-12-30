@@ -2,7 +2,7 @@
 
 Extract several trusted archives at once and see which files were written.
 
-From a checkout, run `python -m pip install .` with Python 3.8+. Some formats need an external tool supported by [patool](https://github.com/wummel/patool). The examples describe the checkout. An older PyPI version may lack these options.
+From a checkout, run `python -m pip install .` with Python 3.8+. Some formats need an external tool supported by [patool](https://github.com/wummel/patool). See the [regression tests](tests) for the expected archive layouts. The examples describe the checkout. An older PyPI version may lack these options.
 
 You can run `python -m de.pack --help` or create ZIPs from this checkout before
 installing dependencies. Extraction and creation of other formats require patool.
